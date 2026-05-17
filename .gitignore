@@ -1,0 +1,6 @@
+# Archivos del sistema operativo
+*.docx
+*.pdf
+__pycache__/
+*.pyc
+.git/
